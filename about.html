@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 | My Anime Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="banner-wrapper" id="banner">
+        <div class="banner-layer layer-bg" style="background-image: url('images/banner-bg.jpg');"></div>
+        <div class="banner-content">
+            <h2 class="banner-title">关于博主</h2>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">从不玩原神</div>
+        <ul class="nav-links">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="archives.html">归档</a></li>
+            <li><a href="friends.html">友人帐</a></li>
+            <li><a href="about.html" class="active">关于</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="main-layout" style="grid-template-columns: 1fr;">
+            <!-- 关于内容卡片 -->
+            <section class="sidebar-box fade-in" style="line-height: 2;">
+                <div style="text-align: center; margin-bottom: 30px;">
+                    <img src="images/avatar.jpg" class="avatar" style="width: 150px; height: 150px;">
+                    <h2 style="margin-top: 15px;">从不玩原神</h2>
+                    <p style="color: var(--accent-color);">Code / Anime / Life</p>
+                </div>
+
+                <h3>👋 嘿，你好！</h3>
+                <p>这里是一个不玩原神（真的吗？）的程序员的个人小站。我热爱前端开发，喜欢在深夜里敲代码，也喜欢在清晨看番。这个博客记录了我对技术的探索和对生活的一点点矫情。</p>
+
+                <h3 style="margin-top: 30px;">🛠️ 技术栈 (技能等级)</h3>
+                <div class="skill-container">
+                    <div class="skill-label">HTML / CSS / JS</div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                    
+                    <div class="skill-label">Vue / React</div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+                    
+                    <div class="skill-label">鸣潮 (游戏理解)</div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 40%;"></div></div>
+                </div>
+
+                <h3 style="margin-top: 30px;">📫 找到我</h3>
+                <p>你可以在 GitHub 上看到我的烂代码，或者通过邮件联系我：your-email@example.com</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Created by 从不玩原神 | 愿你眼中有光</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

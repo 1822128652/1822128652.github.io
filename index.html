@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Anime Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 引入 Google 字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="banner-wrapper" id="banner">
+        <div class="banner-layer layer-single" style="background-image: url('images/banner-bg.jpg');"></div>
+    </div>
+
+    <!-- 动态背景容器 -->
+    <div id="canvas-container"></div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">从不玩原神</div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">首页</a></li>
+            <li><a href="archives.html">归档</a></li>
+            <li><a href="friends.html">友人帐</a></li>
+            <li><a href="about.html">关于</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主体内容 -->
+    <main class="container">
+        <!-- 英雄区保持居中 -->
+        <header class="hero-section">
+            <div class="avatar-wrapper">
+                <img src="images/avatar.jpg" alt="Avatar" class="avatar shadow-drop">
+            </div>
+            <h1 class="fade-in">欢迎来到我的鸣潮小世界</h1>
+            <p class="typewriter">保持热爱，奔赴山海...</p>
+        </header>
+
+        <!-- 主布局：内容 + 侧边栏 -->
+        <div class="main-layout">
+            <!-- 左侧文章列表 -->
+            <section class="post-grid">
+                <!-- 文章卡片... -->
+                <article class="post-card">
+                    <div class="post-img-container">
+                        <div class="post-img" style="background-image: url('images/post1.jpg')"></div>
+                        <span class="category-tag">日常</span>
+                    </div>
+                    <div class="post-info">
+                        <h3>那年夏天的萤火虫</h3>
+                        <p>有些旋律，一旦响起，就会想起那个充满蝉鸣的午后...</p>
+                        <div class="post-meta">
+                            <span><i class="icon">📅</i> 2026-03-20</span>
+                            <span><i class="icon">⏱️</i> 5 min</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- 修改 index.html 中的卡片 1 -->
+                <article class="post-card" onclick="window.location.href='posts/post1.html'">
+                    <div class="post-img-container">
+                        <div class="post-img" style="background-image: url('images/post2.jpg')"></div>
+                        <span class="category-tag">短篇小说</span>
+                    </div>
+                    <div class="post-info">
+                        <h3>第404号禁区：那个深夜修Bug的男人</h3>
+                        <p>凌晨三点，CTO在咆哮，专家在绝望，而他只是喝了一口冷咖啡...</p>
+                        <div class="post-meta">
+                            <span>📅 2026-03-22</span>
+                            <span>⏱️ 3 min read</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- 更多卡片... -->
+            </section>
+
+            <!-- 右侧侧边栏 -->
+            <aside class="sidebar">
+                <div class="sidebar-box profile-card">
+                    <h4>关于煮波</h4>
+                    <p>一个不玩原神的程序员，正在努力学习玩鸣潮中...</p>
+                    <div class="social-links">
+                        <a href="https://github.com/1822128652" target="_blank">Github</a>
+                        <!-- <a href="https://space.bilibili.com/123456" target="_blank">Bilibili</a> -->
+                    </div>
+                </div>
+
+                <div class="sidebar-box categories">
+                    <h4>文章分类</h4>
+                    <ul>
+                        <li>日常 <span>(12)</span></li>
+                        <li>技术 <span>(5)</span></li>
+                        <li>番剧 <span>(8)</span></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 从不玩原神 | 愿你眼中有光</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
