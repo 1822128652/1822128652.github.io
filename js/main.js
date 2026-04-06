@@ -84,9 +84,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // 5. 点击文章卡片跳转
     document.querySelectorAll('.post-card').forEach(card => {
         card.addEventListener('click', () => {
-            // 这里假设你的文章放在 posts 文件夹下
-            // 实际开发时可以根据卡片的 data-id 跳转
-            window.location.href = 'posts/post1.html'; 
+            const url = card.getAttribute('data-url');
+            if (url) {
+                window.location.href = url;
+            }
         });
     });
 
@@ -117,4 +118,39 @@ document.addEventListener('DOMContentLoaded', () => {
             link.classList.remove('active');
         }
     });
+
+    // 8. 阅读进度条逻辑
+    const progressContainer = document.createElement('div');
+    progressContainer.className = 'progress-container';
+    const progressBar = document.createElement('div');
+    progressBar.className = 'progress-bar';
+    progressContainer.appendChild(progressBar);
+    document.body.appendChild(progressContainer);
+
+    window.addEventListener('scroll', () => {
+        const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = (winScroll / height) * 100;
+        progressBar.style.width = scrolled + "%";
+    });
+
+    // 9. 深色模式切换
+    const darkModeToggle = document.getElementById('dark-mode-toggle');
+    const body = document.body;
+
+    // 检查本地存储
+    if (localStorage.getItem('dark-mode') === 'enabled') {
+        body.classList.add('dark-mode');
+    }
+
+    if (darkModeToggle) {
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            if (body.classList.contains('dark-mode')) {
+                localStorage.setItem('dark-mode', 'enabled');
+            } else {
+                localStorage.setItem('dark-mode', 'disabled');
+            }
+        });
+    }
 });

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 
 <head>
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="images\favicon.ico" type="image/x-icon">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Anime Blog</title>
@@ -14,7 +14,10 @@
 <body>
 
     <div class="banner-wrapper" id="banner">
-        <div class="banner-layer layer-single" style="background-image: url('images/banner-bg.jpg');"></div>
+        <div class="banner-layer layer-bg" style="background-image: url('images/banner-bg.jpg');"></div>
+        <div class="banner-layer layer-character" style="display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; font-weight: bold; text-shadow: 0 5px 15px rgba(0,0,0,0.5); pointer-events: none;">
+            𝓡𝓸𝓈𝓮 𝒽𝒶𝓈 𝓃𝓸 𝓅𝓇𝒾𝓃𝒸𝒾𝓅𝓁𝓮, 𝒽𝓮𝒶𝓇𝓉 𝒾𝓈 𝓈𝓊𝓅𝓇𝓮𝓂𝓮.
+        </div>
     </div>
 
     <!-- 动态背景容器 -->
@@ -28,6 +31,7 @@
             <li><a href="archives.html">归档</a></li>
             <li><a href="friends.html">友人帐</a></li>
             <li><a href="about.html">关于</a></li>
+            <li><button id="dark-mode-toggle" title="切换深色模式" style="background:none; border:none; cursor:pointer; font-size:1.2rem; padding:0 10px;">🌓</button></li>
         </ul>
     </nav>
 
@@ -38,7 +42,7 @@
             <div class="avatar-wrapper">
                 <img src="images/avatar.jpg" alt="Avatar" class="avatar shadow-drop">
             </div>
-            <h1 class="fade-in">欢迎来到我的鸣潮小世界</h1>
+            <h1 class="fade-in">你玩原神吗？你玩原神吗？你玩原神吗？</h1>
             <p class="typewriter">保持热爱，奔赴山海...</p>
         </header>
 
@@ -47,9 +51,9 @@
             <!-- 左侧文章列表 -->
             <section class="post-grid">
                 <!-- 文章卡片... -->
-                <article class="post-card">
+                <article class="post-card" data-url="posts/post2.html">
                     <div class="post-img-container">
-                        <div class="post-img" style="background-image: url('images/post1.jpg')"></div>
+                        <div class="post-img" style="background-image: url('images/posts/post1.jpg')"></div>
                         <span class="category-tag">日常</span>
                     </div>
                     <div class="post-info">
@@ -61,10 +65,9 @@
                         </div>
                     </div>
                 </article>
-                <!-- 修改 index.html 中的卡片 1 -->
-                <article class="post-card" onclick="window.location.href='posts/post1.html'">
+                <article class="post-card" data-url="posts/post1.html">
                     <div class="post-img-container">
-                        <div class="post-img" style="background-image: url('images/post2.jpg')"></div>
+                        <div class="post-img" style="background-image: url('images/posts/post2.jpg')"></div>
                         <span class="category-tag">短篇小说</span>
                     </div>
                     <div class="post-info">
@@ -76,11 +79,68 @@
                         </div>
                     </div>
                 </article>
+
+                <!-- 新增卡片 1：恋爱番 -->
+                <article class="post-card" data-url="posts/post3.html">
+                    <div class="post-img-container">
+                        <div class="post-img" style="background-image: url('images/posts/post3.jpg'); filter: hue-rotate(45deg);"></div>
+                        <span class="category-tag">番剧</span>
+                    </div>
+                    <div class="post-info">
+                        <h3>跨越次元的告白：为什么我们还相信纯爱？</h3>
+                        <p>在这个快节奏的时代，那些笨拙的、羞涩的告白，总能击中内心...</p>
+                        <div class="post-meta">
+                            <span>📅 2026-04-01</span>
+                            <span>⏱️ 4 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 新增卡片 2：龙傲天 -->
+                <article class="post-card" data-url="posts/post4.html">
+                    <div class="post-img-container">
+                        <div class="post-img" style="background-image: url('images/posts/post4.jpg'); filter: saturate(1.5);"></div>
+                        <span class="category-tag">短篇小说</span>
+                    </div>
+                    <div class="post-info">
+                        <h3>我，顶级架构师，开局满级权限！</h3>
+                        <p>如果你拥有一个可以修改现实世界代码的编辑器，你会做什么？</p>
+                        <div class="post-meta">
+                            <span>📅 2026-04-03</span>
+                            <span>⏱️ 3 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 新增卡片 3：重生 -->
+                <article class="post-card" data-url="posts/post5.html">
+                    <div class="post-img-container">
+                        <div class="post-img" style="background-image: url('images/posts/post5.jpg'); filter: sepia(0.5);"></div>
+                        <span class="category-tag">短篇小说</span>
+                    </div>
+                    <div class="post-info">
+                        <h3>重生之：这次我选择用 Python 统治世界</h3>
+                        <p>回到十年前，不仅拥有技术视野，还掌握了所有的市场走向...</p>
+                        <div class="post-meta">
+                            <span>📅 2026-04-05</span>
+                            <span>⏱️ 5 min read</span>
+                        </div>
+                    </div>
+                </article>
+
                 <!-- 更多卡片... -->
             </section>
 
             <!-- 右侧侧边栏 -->
             <aside class="sidebar">
+                <div class="sidebar-box search-box">
+                    <h4>搜索文章</h4>
+                    <div class="search-input-wrapper">
+                        <input type="text" placeholder="输入关键词..." id="search-input">
+                        <button id="search-btn">🔍</button>
+                    </div>
+                </div>
+
                 <div class="sidebar-box profile-card">
                     <h4>关于煮波</h4>
                     <p>一个不玩原神的程序员，正在努力学习玩鸣潮中...</p>
