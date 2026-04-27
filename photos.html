@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>照片墙 | My Anime Blog</title>
+    <meta name="description" content="从不玩原神的照片墙 - 记录生活中的每一个美好瞬间">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="banner-wrapper" id="banner">
+        <canvas class="banner-canvas" id="banner-canvas"></canvas>
+        <div class="banner-content">
+            <h2 class="banner-title">每一个瞬间，都值得被记住</h2>
+        </div>
+    </div>
+
+    <main class="container">
+        <header class="hero-section fade-in">
+            <h1 class="fade-in" style="margin-bottom: 5px;">📸 照片墙</h1>
+            <p style="font-style: italic; color: #888; margin-bottom: 20px;">用镜头记录代码之外的风景</p>
+
+            <div class="photo-filters" id="photo-filters">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="landscape">🌄 风景</button>
+                <button class="filter-btn" data-filter="life">☕ 生活</button>
+                <button class="filter-btn" data-filter="code">💻 代码</button>
+                <button class="filter-btn" data-filter="anime">🎨 二次元</button>
+            </div>
+        </header>
+
+        <section class="photo-wall" id="photo-wall">
+            <div class="photo-item" data-category="landscape">
+                <img src="https://picsum.photos/seed/landscape1/600/800" loading="lazy" alt="山间日出">
+                <div class="photo-overlay">
+                    <h4>山间日出</h4>
+                    <p>武功山 · 2025秋</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="life">
+                <img src="https://picsum.photos/seed/cafe1/600/600" loading="lazy" alt="周末咖啡馆">
+                <div class="photo-overlay">
+                    <h4>周末咖啡馆</h4>
+                    <p>上海 · 某个慵懒午后</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="code">
+                <img src="https://picsum.photos/seed/code1/600/900" loading="lazy" alt="深夜代码">
+                <div class="photo-overlay">
+                    <h4>深夜代码</h4>
+                    <p>凌晨三点的屏幕光</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="anime">
+                <img src="https://picsum.photos/seed/anime1/600/700" loading="lazy" alt="秋叶原街景">
+                <div class="photo-overlay">
+                    <h4>秋叶原街景</h4>
+                    <p>东京 · 2025夏</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="landscape">
+                <img src="https://picsum.photos/seed/landscape2/600/750" loading="lazy" alt="海边落日">
+                <div class="photo-overlay">
+                    <h4>海边落日</h4>
+                    <p>青岛 · 栈桥黄昏</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="life">
+                <img src="https://picsum.photos/seed/pet1/600/650" loading="lazy" alt="公司楼下的小猫">
+                <div class="photo-overlay">
+                    <h4>公司楼下的小猫</h4>
+                    <p>每日治愈时刻</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="code">
+                <img src="https://picsum.photos/seed/code2/600/850" loading="lazy" alt="机械键盘">
+                <div class="photo-overlay">
+                    <h4>机械键盘与咖啡</h4>
+                    <p>程序员的浪漫</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="anime">
+                <img src="https://picsum.photos/seed/anime2/600/600" loading="lazy" alt="漫展随手拍">
+                <div class="photo-overlay">
+                    <h4>漫展随手拍</h4>
+                    <p>CP30 · 人山人海</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="landscape">
+                <img src="https://picsum.photos/seed/landscape3/600/800" loading="lazy" alt="古城小巷">
+                <div class="photo-overlay">
+                    <h4>古城小巷</h4>
+                    <p>丽江 · 雨后石板路</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="life">
+                <img src="https://picsum.photos/seed/food1/600/700" loading="lazy" alt="深夜食堂">
+                <div class="photo-overlay">
+                    <h4>深夜食堂</h4>
+                    <p>修完Bug后的慰藉</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="code">
+                <img src="https://picsum.photos/seed/setup1/600/650" loading="lazy" alt="桌面进化史">
+                <div class="photo-overlay">
+                    <h4>桌面进化史</h4>
+                    <p>从单屏到三屏</p>
+                </div>
+            </div>
+            <div class="photo-item" data-category="anime">
+                <img src="https://picsum.photos/seed/anime3/600/900" loading="lazy" alt="手办收藏">
+                <div class="photo-overlay">
+                    <h4>手办收藏</h4>
+                    <p>氪金不如氪手办</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <button class="lightbox-prev" id="lightbox-prev">&#10094;</button>
+        <button class="lightbox-next" id="lightbox-next">&#10095;</button>
+    </div>
+
+    <footer>
+        <p>© 从不玩原神 | 愿你眼中有光</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

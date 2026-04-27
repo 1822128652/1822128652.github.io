@@ -4,29 +4,17 @@
     <link rel="icon" href="images\favicon.ico" type="image/x-icon">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>归档 | My Anime Blog</title>
+    <title>文章归档 | My Anime Blog</title>
+    <meta name="description" content="从不玩原神的博客文章归档 - 按时间线浏览所有文章">
     <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;500&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- 保持一致的 Banner -->
     <div class="banner-wrapper" id="banner">
-        <div class="banner-layer layer-bg" style="background-image: url('images/banner-bg.jpg');"></div>
+        <canvas class="banner-canvas" id="banner-canvas"></canvas>
         <div class="banner-content">
             <h2 class="banner-title">他们的故事仍在继续，我们的旁观到此为止</h2>
         </div>
     </div>
-
-    <nav class="navbar">
-        <div class="logo">从不玩原神</div>
-        <ul class="nav-links">
-            <li><a href="index.html">首页</a></li>
-            <li><a href="archives.html" class="active">归档</a></li>
-            <li><a href="friends.html">友人帐</a></li>
-            <li><a href="about.html">关于</a></li>
-            <li><button id="dark-mode-toggle" title="切换深色模式" style="background:none; border:none; cursor:pointer; font-size:1.2rem; padding:0 10px;">🌓</button></li>
-        </ul>
-    </nav>
 
     <main class="container">
         <section class="sidebar-box fade-in">
@@ -64,20 +52,8 @@
                 
                 <div class="timeline-item">
                     <span class="timeline-date">02-15</span>
-                    <a href="#" class="timeline-title">🚀 GitHub Pages 搭建指南：从零开始</a>
-                </div>
-
-                <!-- 2025年 -->
-                <div class="timeline-year">📅 2025</div>
-                
-                <div class="timeline-item">
-                    <span class="timeline-date">12-25</span>
-                    <a href="#" class="timeline-title">🎲 圣诞节的鸣潮抽卡惨案</a>
-                </div>
-                
-                <div class="timeline-item">
-                    <span class="timeline-date">10-01</span>
-                    <a href="#" class="timeline-title">🤔 关于不玩原神的一百个理由</a>
+                    <span class="timeline-title" style="opacity:0.5;">🚀 GitHub Pages 搭建指南：从零开始</span>
+                    <small style="color:var(--accent-color); margin-left:8px;">(即将撰写)</small>
                 </div>
             </div>
         </section>

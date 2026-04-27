@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 页面未找到 | My Anime Blog</title>
+    <meta name="description" content="你来到了一个不存在的地方呢...">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .not-found {
+            text-align: center;
+            padding: 80px 20px;
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .not-found .code {
+            font-size: 8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-color), var(--primary-pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+        }
+        .not-found .message {
+            font-size: 1.2rem;
+            color: var(--text-color);
+            margin: 20px 0 40px;
+            opacity: 0.7;
+        }
+        .not-found .home-link {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: var(--transition);
+            box-shadow: var(--card-shadow);
+        }
+        .not-found .home-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 133, 162, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="banner-wrapper" id="banner">
+        <canvas class="banner-canvas" id="banner-canvas"></canvas>
+        <div class="banner-content">
+            <h2 class="banner-title">你来到了一个不存在的地方呢...</h2>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="sidebar-box fade-in not-found">
+            <div class="code">404</div>
+            <p class="message">就像某个深夜不小心删除的代码，这一页似乎从未存在过。</p>
+            <a href="index.html" class="home-link">🏠 带我回家</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 从不玩原神 | 愿你眼中有光</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

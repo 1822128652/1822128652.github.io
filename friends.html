@@ -5,29 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>友人帐 | My Anime Blog</title>
+    <meta name="description" content="从不玩原神的友人帐 - 那些值得被记住的朋友们">
     <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;500&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- 保持一致的 Banner -->
     <div class="banner-wrapper" id="banner">
-        <div class="banner-layer layer-bg" style="background-image: url('images/banner-bg.jpg');"></div>
+        <canvas class="banner-canvas" id="banner-canvas"></canvas>
         <div class="banner-content">
             <h2 class="banner-title">我说仲夏苦短，你说蝉鸣悠扬</h2>
         </div>
     </div>
-
-    <!-- 导航栏 -->
-    <nav class="navbar">
-        <div class="logo">从不玩原神</div>
-        <ul class="nav-links">
-            <li><a href="index.html">首页</a></li>
-            <li><a href="archives.html">归档</a></li>
-            <li><a href="friends.html" class="active">友人帐</a></li>
-            <li><a href="about.html">关于</a></li>
-            <li><button id="dark-mode-toggle" title="切换深色模式" style="background:none; border:none; cursor:pointer; font-size:1.2rem; padding:0 10px;">🌓</button></li>
-        </ul>
-    </nav>
 
     <main class="container">
         <!-- 页面介绍区 -->
@@ -40,7 +27,7 @@
             
             <!-- 友人 1 -->
             <a href="https://kaitaolie.github.io/" class="friend-card sidebar-box" target="_blank">
-                <img src="images\friends\lxt.png" alt="Friend" class="friend-avatar">
+                <img src="images\friends\lxt.png" alt="Friend" class="friend-avatar" loading="lazy">
                 <div class="friend-info">
                     <h4>赖佬佬佬佬......</h4>
                     <p>专注大牛的技术大牛</p>

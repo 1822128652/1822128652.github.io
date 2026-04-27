@@ -5,55 +5,63 @@
     <link rel="icon" href="images\favicon.ico" type="image/x-icon">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Anime Blog</title>
+    <title>My Anime Blog - 从不玩原神的个人博客</title>
+    <meta name="description" content="从不玩原神的个人博客 - 一个不玩原神的程序员，记录代码、番剧与生活中的一切美好。">
+    <meta property="og:title" content="My Anime Blog - 从不玩原神">
+    <meta property="og:description" content="保持热爱，奔赴山海...">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="css/style.css">
-    <!-- 引入 Google 字体 -->
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;500&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <div class="banner-wrapper" id="banner">
-        <div class="banner-layer layer-bg" style="background-image: url('images/banner-bg.jpg');"></div>
-        <div class="banner-layer layer-character" style="display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; font-weight: bold; text-shadow: 0 5px 15px rgba(0,0,0,0.5); pointer-events: none;">
-            𝓡𝓸𝓈𝓮 𝒽𝒶𝓈 𝓃𝓸 𝓅𝓇𝒾𝓃𝒸𝒾𝓅𝓁𝓮, 𝒽𝓮𝒶𝓇𝓉 𝒾𝓈 𝓈𝓊𝓅𝓇𝓮𝓂𝓮.
+        <canvas class="banner-canvas" id="banner-canvas"></canvas>
+        <div class="banner-content">
+            <p class="banner-title" style="font-weight:300; letter-spacing:0.2em;">𝓡𝓸𝓈𝓮 𝒽𝒶𝓈 𝓃𝓸 𝓅𝓇𝒾𝓃𝒸𝒾𝓅𝓁𝓮</p>
+            <p style="font-size:0.85rem; opacity:0.6; margin-top:6px;">𝒽𝓮𝒶𝓇𝓉 𝒾𝓈 𝓈𝓊𝓅𝓇𝓮𝓂𝓮</p>
         </div>
     </div>
 
     <!-- 动态背景容器 -->
     <div id="canvas-container"></div>
 
-    <!-- 导航栏 -->
-    <nav class="navbar">
-        <div class="logo">从不玩原神</div>
-        <ul class="nav-links">
-            <li><a href="#" class="active">首页</a></li>
-            <li><a href="archives.html">归档</a></li>
-            <li><a href="friends.html">友人帐</a></li>
-            <li><a href="about.html">关于</a></li>
-            <li><button id="dark-mode-toggle" title="切换深色模式" style="background:none; border:none; cursor:pointer; font-size:1.2rem; padding:0 10px;">🌓</button></li>
-        </ul>
-    </nav>
-
     <!-- 主体内容 -->
     <main class="container">
         <!-- 英雄区保持居中 -->
         <header class="hero-section">
             <div class="avatar-wrapper">
-                <img src="images/avatar.jpg" alt="Avatar" class="avatar shadow-drop">
+                <img src="images/avatar.jpg" alt="Avatar" class="avatar" loading="lazy">
             </div>
             <h1 class="fade-in">你玩原神吗？你玩原神吗？你玩原神吗？</h1>
             <p class="typewriter">保持热爱，奔赴山海...</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-num">5</div>
+                    <div class="stat-label">文章</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">3</div>
+                    <div class="stat-label">分类</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">2026</div>
+                    <div class="stat-label">始于</div>
+                </div>
+            </div>
         </header>
 
         <!-- 主布局：内容 + 侧边栏 -->
         <div class="main-layout">
             <!-- 左侧文章列表 -->
             <section class="post-grid">
-                <!-- 文章卡片... -->
-                <article class="post-card" data-url="posts/post2.html">
+                <div class="section-header">
+                    <h2>📝 最近文章</h2>
+                </div>
+
+                <a class="post-card featured" href="posts/post2.html">
                     <div class="post-img-container">
-                        <div class="post-img" style="background-image: url('images/posts/post1.jpg')"></div>
+                        <div class="post-img" style="background-image: url('images/posts/post2.jpg')"></div>
                         <span class="category-tag">日常</span>
                     </div>
                     <div class="post-info">
@@ -64,10 +72,12 @@
                             <span><i class="icon">⏱️</i> 5 min</span>
                         </div>
                     </div>
-                </article>
-                <article class="post-card" data-url="posts/post1.html">
+                </a>
+
+                <div class="post-card-grid">
+                <a class="post-card" href="posts/post1.html">
                     <div class="post-img-container">
-                        <div class="post-img" style="background-image: url('images/posts/post2.jpg')"></div>
+                        <div class="post-img" style="background-image: url('images/posts/post1.jpg')"></div>
                         <span class="category-tag">短篇小说</span>
                     </div>
                     <div class="post-info">
@@ -78,12 +88,11 @@
                             <span>⏱️ 3 min read</span>
                         </div>
                     </div>
-                </article>
+                </a>
 
-                <!-- 新增卡片 1：恋爱番 -->
-                <article class="post-card" data-url="posts/post3.html">
+                <a class="post-card" href="posts/post3.html">
                     <div class="post-img-container">
-                        <div class="post-img" style="background-image: url('images/posts/post3.jpg'); filter: hue-rotate(45deg);"></div>
+                        <div class="post-img" style="background-image: url('images/posts/post3.jpg')"></div>
                         <span class="category-tag">番剧</span>
                     </div>
                     <div class="post-info">
@@ -94,12 +103,11 @@
                             <span>⏱️ 4 min read</span>
                         </div>
                     </div>
-                </article>
+                </a>
 
-                <!-- 新增卡片 2：龙傲天 -->
-                <article class="post-card" data-url="posts/post4.html">
+                <a class="post-card" href="posts/post4.html">
                     <div class="post-img-container">
-                        <div class="post-img" style="background-image: url('images/posts/post4.jpg'); filter: saturate(1.5);"></div>
+                        <div class="post-img" style="background-image: url('images/posts/post4.jpg')"></div>
                         <span class="category-tag">短篇小说</span>
                     </div>
                     <div class="post-info">
@@ -110,12 +118,11 @@
                             <span>⏱️ 3 min read</span>
                         </div>
                     </div>
-                </article>
+                </a>
 
-                <!-- 新增卡片 3：重生 -->
-                <article class="post-card" data-url="posts/post5.html">
+                <a class="post-card" href="posts/post5.html">
                     <div class="post-img-container">
-                        <div class="post-img" style="background-image: url('images/posts/post5.jpg'); filter: sepia(0.5);"></div>
+                        <div class="post-img" style="background-image: url('images/posts/post5.jpg')"></div>
                         <span class="category-tag">短篇小说</span>
                     </div>
                     <div class="post-info">
@@ -126,9 +133,9 @@
                             <span>⏱️ 5 min read</span>
                         </div>
                     </div>
-                </article>
+                </a>
+                </div>
 
-                <!-- 更多卡片... -->
             </section>
 
             <!-- 右侧侧边栏 -->
